@@ -20,6 +20,11 @@
 ### About 
 <i>
 
+I am a dedicated and passionate professional in the field of Software Development, with a solid experience in web projects using technologies such as React, NodeJS, and both relational and non-relational databases. I hold a degree in Electrical Engineering from UFOP and completed a postgraduate program focused on Software Development at PUC Minas, where I deepened my knowledge and technical skills in this dynamic and challenging field.
+
+Throughout my career, I have had the opportunity to work on projects developing new functionalities for fleet monitoring websites, marketplace websites, and ERP migration, always striving to apply the best development practices to ensure the quality, efficiency, and security of the products developed. I have experience in NodeJS, React, which allows me to contribute significantly to agile and collaborative development teams.
+
+I have a proactive profile, focused on results, and always seeking continuous learning to keep up with innovations and trends in the technology market. I am motivated to take on new challenges and contribute to the success of projects that aim to positively impact the current technological landscape.
 <br />
 
 <br />
@@ -37,11 +42,6 @@ Tenho um perfil proativo, focado em resultados e sempre em busca de aprendizado 
 <br />
 </i>
 
-I am a dedicated and passionate professional in the field of Software Development, with a solid experience in web projects using technologies such as React, NodeJS, and both relational and non-relational databases. I hold a degree in Electrical Engineering from UFOP and completed a postgraduate program focused on Software Development at PUC Minas, where I deepened my knowledge and technical skills in this dynamic and challenging field.
-
-Throughout my career, I have had the opportunity to work on projects developing new functionalities for fleet monitoring websites, marketplace websites, and ERP migration, always striving to apply the best development practices to ensure the quality, efficiency, and security of the products developed. I have experience in NodeJS, React, which allows me to contribute significantly to agile and collaborative development teams.
-
-I have a proactive profile, focused on results, and always seeking continuous learning to keep up with innovations and trends in the technology market. I am motivated to take on new challenges and contribute to the success of projects that aim to positively impact the current technological landscape.
 <br />
 
 <img align="center" padding="0" alt="Imagem do footer da pagina contendo um trilho de trem ao por do sol" src="https://media.licdn.com/dms/image/C5616AQEy_2s0SSuEUA/profile-displaybackgroundimage-shrink_350_1400/0/1658235864274?e=1714608000&v=beta&t=jYrHUWyaoJJ--afHNEZQvgMZ2w9tMoNetRLLjFJ_Oho">
