@@ -41,6 +41,4 @@ Tenho um perfil proativo, focado em resultados e sempre em busca de aprendizado 
 
 <br />
 </i>
-
 <br />
-src="https://media.licdn.com/dms/image/C5616AQEy_2s0SSuEUA/profile-displaybackgroundimage-shrink_350_1400/0/1658235864274?e=1714608000&v=beta&t=jYrHUWyaoJJ--afHNEZQvgMZ2w9tMoNetRLLjFJ_Oho">
